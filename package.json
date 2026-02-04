@@ -1,0 +1,26 @@
+{
+  "name": "mini-crm",
+  "version": "1.0.0",
+  "description": "A full-stack Client Lead Management System (Mini CRM) for managing business leads",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "npm run start:server",
+    "start:server": "cd server && npm run dev",
+    "start:client": "cd client && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\""
+  },
+  "keywords": [
+    "crm",
+    "lead-management",
+    "mern",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
